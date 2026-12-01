@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0" version="24.0.0" type="device">
+  <diagram id="kscst-flowchart" name="StudyGuard AI Flowchart">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- ROW 1 -->
+        <!-- USER INPUT -->
+        <mxCell id="user_input" value="&lt;b&gt;USER INPUT&lt;/b&gt;&lt;br&gt;Upload Student Record&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(CSV / Portal Logs)&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="55" width="120" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- 1. Data Preprocessing -->
+        <mxCell id="box1" value="&lt;b&gt;1. Data Preprocessing&lt;/b&gt;&lt;br&gt;Data Ingestion + Cleaning&lt;br&gt;Anonymize Student ID (USN)&lt;br&gt;Handle Missing Values" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="200" y="50" width="200" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- 2. Data Validation -->
+        <mxCell id="box2" value="&lt;b&gt;2. Data Validation&lt;/b&gt;&lt;br&gt;Validate Attribute Ranges&lt;br&gt;Check Marks (0-100), Attendance (0-100%)&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Schema &amp;amp; Integrity Check)&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="440" y="50" width="220" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- Invalid Data -->
+        <mxCell id="invalid_data" value="&lt;b&gt;Invalid Data&lt;/b&gt;&lt;br&gt;Shows Error Alert&lt;br&gt;and Stops Process" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="475" y="160" width="150" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- 3. Feature Extraction -->
+        <mxCell id="box3" value="&lt;b&gt;3. Feature Extraction&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align: left;&quot;&gt;&lt;b&gt;(i) Academic Features&lt;/b&gt;&lt;br&gt;• Internal Assessment Marks (CIE / IATs)&lt;br&gt;• Semester SGPA / Cumulative CGPA&lt;br&gt;• First Year Approved Credit Ratio&lt;br&gt;• Subject Backlog Count&lt;br&gt;• Tuition Fee Payment &amp;amp; Scholarship Status&lt;br&gt;&lt;br&gt;&lt;b&gt;(ii) Behavioral &amp;amp; Attendance Features&lt;/b&gt;&lt;br&gt;• Class Attendance Percentage&lt;br&gt;• Lab Practical Regularity&lt;br&gt;• LMS Portal Logins &amp;amp; Course Views&lt;br&gt;• Assignment Submission Delay Count&lt;br&gt;• Classroom Discussion &amp;amp; Engagement Logs&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="710" y="30" width="410" height="230" as="geometry" />
+        </mxCell>
+
+        <!-- ROW 2 -->
+        <!-- 4. Behavioral Analysis -->
+        <mxCell id="box4" value="&lt;b&gt;4. Behavioral Analysis&lt;/b&gt;&lt;br&gt;Track Consecutive Absence Days (&amp;gt;7 Days Flagged)&lt;br&gt;Monitor LMS Engagement Inactivity Duration&lt;br&gt;Calculate Attendance Trajectory &amp;amp; Decline Slopes&lt;br&gt;Capture Academic Disengagement Events" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="720" y="300" width="390" height="95" as="geometry" />
+        </mxCell>
+
+        <!-- 5. Feature Vector -->
+        <mxCell id="box5" value="&lt;b&gt;5. Feature Vector&lt;/b&gt;&lt;br&gt;Static + Behavioral Features&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;(Unified Normalized Array: 0 - 1)&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="310" width="180" height="75" as="geometry" />
+        </mxCell>
+
+        <!-- 6. Machine Learning Classifier -->
+        <mxCell id="box6" value="&lt;b&gt;6. Machine Learning Classifier&lt;/b&gt;&lt;br&gt;&lt;b&gt;(XGBoost Model)&lt;/b&gt;&lt;br&gt;Training + Prediction Phase&lt;br&gt;Calibrated Dropout Probability&lt;br&gt;Threshold Tuned (Youden&amp;apos;s J)" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="305" width="200" height="85" as="geometry" />
+        </mxCell>
+
+        <!-- 7. Risk Scoring Module -->
+        <mxCell id="box7" value="&lt;b&gt;7. Risk Scoring Module&lt;/b&gt;&lt;br&gt;Converts Prediction into Risk Score&lt;br&gt;&lt;b&gt;(Intervention Priority Score)&lt;/b&gt;&lt;br&gt;Safe : 0 - 35%&lt;br&gt;Moderate : 36 - 65%&lt;br&gt;Critical : 66 - 100%" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="295" width="180" height="105" as="geometry" />
+        </mxCell>
+
+        <!-- ROW 3 -->
+        <!-- 8. Results Explanation -->
+        <mxCell id="box8" value="&lt;b&gt;8. Results Explanation&lt;/b&gt;&lt;br&gt;&lt;b&gt;(SHAP Factor Attribution)&lt;/b&gt;&lt;br&gt;Attendance Drops Detected&lt;br&gt;Low CIE Marks Identified&lt;br&gt;Lab Absence Flagged&lt;br&gt;LMS Inactivity Logged&lt;br&gt;Fee Pending Status Checked" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="440" width="190" height="135" as="geometry" />
+        </mxCell>
+
+        <!-- 9. Output to User -->
+        <mxCell id="box9" value="&lt;b&gt;9. Output to Proctor / User&lt;/b&gt;&lt;br&gt;Student ID &amp;amp; Profile Details&lt;br&gt;Prediction Result (Safe / Moderate / Critical)&lt;br&gt;Risk Score (Percentage)&lt;br&gt;Explanation of Detected Factors&lt;br&gt;Recommended Intervention Action" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="270" y="445" width="270" height="125" as="geometry" />
+        </mxCell>
+
+        <!-- 10. History and Storage -->
+        <mxCell id="box10" value="&lt;b&gt;10. History and Storage&lt;/b&gt;&lt;br&gt;Stores Assessment History in Database&lt;br&gt;Stores Student Prediction, Risk Score &amp;amp; TimeStamp&lt;br&gt;Stores Detected Root Factors &amp;amp; Explanations&lt;br&gt;Logs Mentoring Actions &amp;amp; Follow-up Tracking" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="580" y="445" width="340" height="125" as="geometry" />
+        </mxCell>
+
+        <!-- Database -->
+        <mxCell id="box_db" value="&lt;b&gt;Database&lt;/b&gt;&lt;br&gt;(Cloud Firestore)" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="960" y="475" width="160" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- ARROWS & CONNECTORS -->
+        <!-- USER INPUT -> 1 -->
+        <mxCell id="edge1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="user_input" target="box1" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 1 -> 2 -->
+        <mxCell id="edge2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="box1" target="box2" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 2 -> Invalid Data (NO) -->
+        <mxCell id="edge_no" value="NO" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontFamily=Arial;fontStyle=1;" edge="1" source="box2" target="invalid_data" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 2 -> 3 (YES) -->
+        <mxCell id="edge_yes" value="YES" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontFamily=Arial;fontStyle=1;" edge="1" source="box2" target="box3" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 3 -> 4 -->
+        <mxCell id="edge3_4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="box3" target="box4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 4 -> 5 -->
+        <mxCell id="edge4_5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="box4" target="box5" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 5 -> 6 -->
+        <mxCell id="edge5_6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="box5" target="box6" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 6 -> 7 -->
+        <mxCell id="edge6_7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="box6" target="box7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 7 -> 8 -->
+        <mxCell id="edge7_8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="box7" target="box8" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 8 -> 9 -->
+        <mxCell id="edge8_9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="box8" target="box9" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 9 -> 10 -->
+        <mxCell id="edge9_10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="box9" target="box10" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- 10 -> Database -->
+        <mxCell id="edge10_db" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;" edge="1" source="box10" target="box_db" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

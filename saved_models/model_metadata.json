@@ -1,0 +1,393 @@
+{
+  "model_type": "XGBoostClassifier",
+  "version": "2.0.0",
+  "framework": "XGBoost + SHAP TreeExplainer",
+  "champion_metrics": {
+    "accuracy": 0.8903954802259887,
+    "precision": 0.8638132295719845,
+    "recall": 0.7816901408450704,
+    "f1_score": 0.8207024029574861,
+    "roc_auc": 0.9348503667596261,
+    "confusion_matrix": [
+      [
+        566,
+        35
+      ],
+      [
+        62,
+        222
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.9012738853503185,
+        "recall": 0.9417637271214643,
+        "f1-score": 0.9210740439381611,
+        "support": 601.0
+      },
+      "1": {
+        "precision": 0.8638132295719845,
+        "recall": 0.7816901408450704,
+        "f1-score": 0.8207024029574861,
+        "support": 284.0
+      },
+      "accuracy": 0.8903954802259887,
+      "macro avg": {
+        "precision": 0.8825435574611515,
+        "recall": 0.8617269339832674,
+        "f1-score": 0.8708882234478236,
+        "support": 885.0
+      },
+      "weighted avg": {
+        "precision": 0.8892526127615651,
+        "recall": 0.8903954802259887,
+        "f1-score": 0.8888643873974698,
+        "support": 885.0
+      }
+    }
+  },
+  "all_model_results": {
+    "XGBoost": {
+      "accuracy": 0.8903954802259887,
+      "precision": 0.8638132295719845,
+      "recall": 0.7816901408450704,
+      "f1_score": 0.8207024029574861,
+      "roc_auc": 0.9348503667596261,
+      "confusion_matrix": [
+        [
+          566,
+          35
+        ],
+        [
+          62,
+          222
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9012738853503185,
+          "recall": 0.9417637271214643,
+          "f1-score": 0.9210740439381611,
+          "support": 601.0
+        },
+        "1": {
+          "precision": 0.8638132295719845,
+          "recall": 0.7816901408450704,
+          "f1-score": 0.8207024029574861,
+          "support": 284.0
+        },
+        "accuracy": 0.8903954802259887,
+        "macro avg": {
+          "precision": 0.8825435574611515,
+          "recall": 0.8617269339832674,
+          "f1-score": 0.8708882234478236,
+          "support": 885.0
+        },
+        "weighted avg": {
+          "precision": 0.8892526127615651,
+          "recall": 0.8903954802259887,
+          "f1-score": 0.8888643873974698,
+          "support": 885.0
+        }
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.8745762711864407,
+      "precision": 0.8502024291497976,
+      "recall": 0.7394366197183099,
+      "f1_score": 0.7909604519774012,
+      "roc_auc": 0.9229921961050831,
+      "confusion_matrix": [
+        [
+          564,
+          37
+        ],
+        [
+          74,
+          210
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8840125391849529,
+          "recall": 0.9384359400998337,
+          "f1-score": 0.910411622276029,
+          "support": 601.0
+        },
+        "1": {
+          "precision": 0.8502024291497976,
+          "recall": 0.7394366197183099,
+          "f1-score": 0.7909604519774012,
+          "support": 284.0
+        },
+        "accuracy": 0.8745762711864407,
+        "macro avg": {
+          "precision": 0.8671074841673753,
+          "recall": 0.8389362799090718,
+          "f1-score": 0.8506860371267151,
+          "support": 885.0
+        },
+        "weighted avg": {
+          "precision": 0.8731627411623721,
+          "recall": 0.8745762711864407,
+          "f1-score": 0.8720792693214412,
+          "support": 885.0
+        }
+      }
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8779661016949153,
+      "precision": 0.8636363636363636,
+      "recall": 0.7359154929577465,
+      "f1_score": 0.7946768060836502,
+      "roc_auc": 0.927603055939631,
+      "confusion_matrix": [
+        [
+          568,
+          33
+        ],
+        [
+          75,
+          209
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8833592534992224,
+          "recall": 0.9450915141430949,
+          "f1-score": 0.9131832797427653,
+          "support": 601.0
+        },
+        "1": {
+          "precision": 0.8636363636363636,
+          "recall": 0.7359154929577465,
+          "f1-score": 0.7946768060836502,
+          "support": 284.0
+        },
+        "accuracy": 0.8779661016949153,
+        "macro avg": {
+          "precision": 0.873497808567793,
+          "recall": 0.8405035035504207,
+          "f1-score": 0.8539300429132077,
+          "support": 885.0
+        },
+        "weighted avg": {
+          "precision": 0.8770301001421016,
+          "recall": 0.8779661016949153,
+          "f1-score": 0.8751540836758854,
+          "support": 885.0
+        }
+      }
+    }
+  },
+  "n_samples": 4424,
+  "n_features": 48,
+  "feature_names": [
+    "Marital status",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Age at enrollment",
+    "International",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP",
+    "raisedhands",
+    "VisITedResources",
+    "AnnouncementsView",
+    "Discussion",
+    "StudentAbsenceDays",
+    "ParentAnsweringSurvey",
+    "ParentschoolSatisfaction",
+    "engagement_score",
+    "participation_score",
+    "activity_score",
+    "behavior_risk_score",
+    "academic_pass_ratio",
+    "academic_avg_grade",
+    "academic_behavioral_risk_index"
+  ],
+  "academic_features": [
+    "Marital status",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Age at enrollment",
+    "International",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP",
+    "academic_pass_ratio",
+    "academic_avg_grade"
+  ],
+  "behavioral_features": [
+    "raisedhands",
+    "VisITedResources",
+    "AnnouncementsView",
+    "Discussion",
+    "StudentAbsenceDays",
+    "ParentAnsweringSurvey",
+    "ParentschoolSatisfaction",
+    "engagement_score",
+    "participation_score",
+    "activity_score",
+    "behavior_risk_score",
+    "academic_behavioral_risk_index"
+  ],
+  "top_feature_importances": [
+    {
+      "feature": "academic_pass_ratio",
+      "importance": 0.23873406648635864,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 2nd sem (approved)",
+      "importance": 0.10574433952569962,
+      "category": "Academic"
+    },
+    {
+      "feature": "Tuition fees up to date",
+      "importance": 0.073108971118927,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 1st sem (enrolled)",
+      "importance": 0.04033246263861656,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 2nd sem (enrolled)",
+      "importance": 0.03140748292207718,
+      "category": "Academic"
+    },
+    {
+      "feature": "Age at enrollment",
+      "importance": 0.020489869639277458,
+      "category": "Academic"
+    },
+    {
+      "feature": "Debtor",
+      "importance": 0.01881265826523304,
+      "category": "Academic"
+    },
+    {
+      "feature": "Gender",
+      "importance": 0.017882870510220528,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 2nd sem (grade)",
+      "importance": 0.016705073416233063,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 1st sem (credited)",
+      "importance": 0.01643472909927368,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 2nd sem (without evaluations)",
+      "importance": 0.016116630285978317,
+      "category": "Academic"
+    },
+    {
+      "feature": "Mother's occupation",
+      "importance": 0.01608974114060402,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 2nd sem (credited)",
+      "importance": 0.016060074791312218,
+      "category": "Academic"
+    },
+    {
+      "feature": "academic_behavioral_risk_index",
+      "importance": 0.015390751883387566,
+      "category": "Behavioral"
+    },
+    {
+      "feature": "Course",
+      "importance": 0.01535221841186285,
+      "category": "Academic"
+    },
+    {
+      "feature": "Scholarship holder",
+      "importance": 0.014772413298487663,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 1st sem (approved)",
+      "importance": 0.013418633490800858,
+      "category": "Academic"
+    },
+    {
+      "feature": "academic_avg_grade",
+      "importance": 0.013343011029064655,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 1st sem (without evaluations)",
+      "importance": 0.013304781168699265,
+      "category": "Academic"
+    },
+    {
+      "feature": "Curricular units 2nd sem (evaluations)",
+      "importance": 0.012658374384045601,
+      "category": "Academic"
+    }
+  ],
+  "target_distribution": {
+    "Dropout (1)": 1421,
+    "Graduate_Enrolled (0)": 3003
+  }
+}
